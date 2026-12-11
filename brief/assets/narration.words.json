@@ -1,0 +1,646 @@
+{
+ "text": "What if the Moon disappeared tonight? Not exploded. Just gone. First, the night goes dark. The Moon is the brightest thing in our night sky, and without it, the stars take over. Then the oceans calm down. The Moon makes most of our tides, so with only the Sun left pulling, tides shrink to about a third. Next, the clock stops changing. For billions of years the Moon has slowed Earth's spin, making every day a little longer. That slowdown mostly stops. And then the scary part. The Moon keeps Earth's tilt steady. Without it, our axis could wobble over millions of years, and the seasons could swing wildly. So one night without the Moon is just darker. A million years without it could be a different planet.",
+ "voice": "ElevenLabs stock voice George (JBFqnCBsd6RMkjVDRZzb), eleven_multilingual_v2",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "word": "if",
+   "start": 0.255,
+   "end": 0.325
+  },
+  {
+   "word": "the",
+   "start": 0.372,
+   "end": 0.441
+  },
+  {
+   "word": "Moon",
+   "start": 0.499,
+   "end": 0.72
+  },
+  {
+   "word": "disappeared",
+   "start": 0.778,
+   "end": 1.265
+  },
+  {
+   "word": "tonight?",
+   "start": 1.289,
+   "end": 1.858
+  },
+  {
+   "word": "Not",
+   "start": 2.461,
+   "end": 2.67
+  },
+  {
+   "word": "exploded.",
+   "start": 2.728,
+   "end": 3.553
+  },
+  {
+   "word": "Just",
+   "start": 3.994,
+   "end": 4.238
+  },
+  {
+   "word": "gone.",
+   "start": 4.307,
+   "end": 4.818
+  },
+  {
+   "word": "First,",
+   "start": 5.422,
+   "end": 5.898
+  },
+  {
+   "word": "the",
+   "start": 5.944,
+   "end": 6.049
+  },
+  {
+   "word": "night",
+   "start": 6.107,
+   "end": 6.293
+  },
+  {
+   "word": "goes",
+   "start": 6.339,
+   "end": 6.548
+  },
+  {
+   "word": "dark.",
+   "start": 6.606,
+   "end": 7.163
+  },
+  {
+   "word": "The",
+   "start": 7.546,
+   "end": 7.663
+  },
+  {
+   "word": "Moon",
+   "start": 7.721,
+   "end": 7.918
+  },
+  {
+   "word": "is",
+   "start": 7.964,
+   "end": 8.034
+  },
+  {
+   "word": "the",
+   "start": 8.081,
+   "end": 8.15
+  },
+  {
+   "word": "brightest",
+   "start": 8.197,
+   "end": 8.591
+  },
+  {
+   "word": "thing",
+   "start": 8.638,
+   "end": 8.847
+  },
+  {
+   "word": "in",
+   "start": 8.893,
+   "end": 8.951
+  },
+  {
+   "word": "our",
+   "start": 9.009,
+   "end": 9.114
+  },
+  {
+   "word": "night",
+   "start": 9.172,
+   "end": 9.381
+  },
+  {
+   "word": "sky,",
+   "start": 9.427,
+   "end": 10.066
+  },
+  {
+   "word": "and",
+   "start": 10.159,
+   "end": 10.298
+  },
+  {
+   "word": "without",
+   "start": 10.356,
+   "end": 10.693
+  },
+  {
+   "word": "it,",
+   "start": 10.762,
+   "end": 11.041
+  },
+  {
+   "word": "the",
+   "start": 11.192,
+   "end": 11.308
+  },
+  {
+   "word": "stars",
+   "start": 11.355,
+   "end": 11.726
+  },
+  {
+   "word": "take",
+   "start": 11.773,
+   "end": 11.981
+  },
+  {
+   "word": "over.",
+   "start": 12.028,
+   "end": 12.504
+  },
+  {
+   "word": "Then",
+   "start": 12.887,
+   "end": 13.084
+  },
+  {
+   "word": "the",
+   "start": 13.131,
+   "end": 13.212
+  },
+  {
+   "word": "oceans",
+   "start": 13.282,
+   "end": 13.63
+  },
+  {
+   "word": "calm",
+   "start": 13.7,
+   "end": 13.909
+  },
+  {
+   "word": "down.",
+   "start": 13.99,
+   "end": 14.559
+  },
+  {
+   "word": "The",
+   "start": 15.0,
+   "end": 15.116
+  },
+  {
+   "word": "Moon",
+   "start": 15.163,
+   "end": 15.348
+  },
+  {
+   "word": "makes",
+   "start": 15.406,
+   "end": 15.604
+  },
+  {
+   "word": "most",
+   "start": 15.673,
+   "end": 15.906
+  },
+  {
+   "word": "of",
+   "start": 15.952,
+   "end": 15.998
+  },
+  {
+   "word": "our",
+   "start": 16.056,
+   "end": 16.172
+  },
+  {
+   "word": "tides,",
+   "start": 16.23,
+   "end": 16.799
+  },
+  {
+   "word": "so",
+   "start": 16.915,
+   "end": 17.032
+  },
+  {
+   "word": "with",
+   "start": 17.09,
+   "end": 17.217
+  },
+  {
+   "word": "only",
+   "start": 17.264,
+   "end": 17.449
+  },
+  {
+   "word": "the",
+   "start": 17.508,
+   "end": 17.589
+  },
+  {
+   "word": "Sun",
+   "start": 17.635,
+   "end": 17.867
+  },
+  {
+   "word": "left",
+   "start": 17.937,
+   "end": 18.123
+  },
+  {
+   "word": "pulling,",
+   "start": 18.181,
+   "end": 18.645
+  },
+  {
+   "word": "tides",
+   "start": 18.761,
+   "end": 19.133
+  },
+  {
+   "word": "shrink",
+   "start": 19.168,
+   "end": 19.458
+  },
+  {
+   "word": "to",
+   "start": 19.528,
+   "end": 19.597
+  },
+  {
+   "word": "about",
+   "start": 19.679,
+   "end": 19.911
+  },
+  {
+   "word": "a",
+   "start": 19.957,
+   "end": 19.992
+  },
+  {
+   "word": "third.",
+   "start": 20.062,
+   "end": 20.573
+  },
+  {
+   "word": "Next,",
+   "start": 20.956,
+   "end": 21.281
+  },
+  {
+   "word": "the",
+   "start": 21.304,
+   "end": 21.397
+  },
+  {
+   "word": "clock",
+   "start": 21.443,
+   "end": 21.652
+  },
+  {
+   "word": "stops",
+   "start": 21.699,
+   "end": 21.966
+  },
+  {
+   "word": "changing.",
+   "start": 22.012,
+   "end": 22.639
+  },
+  {
+   "word": "For",
+   "start": 22.883,
+   "end": 23.034
+  },
+  {
+   "word": "billions",
+   "start": 23.08,
+   "end": 23.44
+  },
+  {
+   "word": "of",
+   "start": 23.475,
+   "end": 23.545
+  },
+  {
+   "word": "years",
+   "start": 23.614,
+   "end": 23.905
+  },
+  {
+   "word": "the",
+   "start": 23.963,
+   "end": 24.044
+  },
+  {
+   "word": "Moon",
+   "start": 24.102,
+   "end": 24.323
+  },
+  {
+   "word": "has",
+   "start": 24.369,
+   "end": 24.474
+  },
+  {
+   "word": "slowed",
+   "start": 24.52,
+   "end": 24.833
+  },
+  {
+   "word": "Earth's",
+   "start": 24.915,
+   "end": 25.205
+  },
+  {
+   "word": "spin,",
+   "start": 25.24,
+   "end": 25.751
+  },
+  {
+   "word": "making",
+   "start": 25.925,
+   "end": 26.238
+  },
+  {
+   "word": "every",
+   "start": 26.296,
+   "end": 26.54
+  },
+  {
+   "word": "day",
+   "start": 26.598,
+   "end": 26.772
+  },
+  {
+   "word": "a",
+   "start": 26.819,
+   "end": 26.842
+  },
+  {
+   "word": "little",
+   "start": 26.877,
+   "end": 27.097
+  },
+  {
+   "word": "longer.",
+   "start": 27.132,
+   "end": 27.689
+  },
+  {
+   "word": "That",
+   "start": 28.131,
+   "end": 28.363
+  },
+  {
+   "word": "slowdown",
+   "start": 28.444,
+   "end": 29.048
+  },
+  {
+   "word": "mostly",
+   "start": 29.199,
+   "end": 29.57
+  },
+  {
+   "word": "stops.",
+   "start": 29.628,
+   "end": 30.255
+  },
+  {
+   "word": "And",
+   "start": 30.766,
+   "end": 30.905
+  },
+  {
+   "word": "then",
+   "start": 30.963,
+   "end": 31.103
+  },
+  {
+   "word": "the",
+   "start": 31.149,
+   "end": 31.219
+  },
+  {
+   "word": "scary",
+   "start": 31.265,
+   "end": 31.614
+  },
+  {
+   "word": "part.",
+   "start": 31.672,
+   "end": 32.09
+  },
+  {
+   "word": "The",
+   "start": 32.264,
+   "end": 32.368
+  },
+  {
+   "word": "Moon",
+   "start": 32.415,
+   "end": 32.6
+  },
+  {
+   "word": "keeps",
+   "start": 32.67,
+   "end": 32.914
+  },
+  {
+   "word": "Earth's",
+   "start": 33.007,
+   "end": 33.332
+  },
+  {
+   "word": "tilt",
+   "start": 33.378,
+   "end": 33.657
+  },
+  {
+   "word": "steady.",
+   "start": 33.727,
+   "end": 34.307
+  },
+  {
+   "word": "Without",
+   "start": 34.481,
+   "end": 34.864
+  },
+  {
+   "word": "it,",
+   "start": 34.934,
+   "end": 35.131
+  },
+  {
+   "word": "our",
+   "start": 35.224,
+   "end": 35.387
+  },
+  {
+   "word": "axis",
+   "start": 35.445,
+   "end": 35.828
+  },
+  {
+   "word": "could",
+   "start": 35.886,
+   "end": 36.025
+  },
+  {
+   "word": "wobble",
+   "start": 36.06,
+   "end": 36.327
+  },
+  {
+   "word": "over",
+   "start": 36.362,
+   "end": 36.525
+  },
+  {
+   "word": "millions",
+   "start": 36.594,
+   "end": 36.931
+  },
+  {
+   "word": "of",
+   "start": 36.966,
+   "end": 37.024
+  },
+  {
+   "word": "years,",
+   "start": 37.093,
+   "end": 37.627
+  },
+  {
+   "word": "and",
+   "start": 37.906,
+   "end": 38.045
+  },
+  {
+   "word": "the",
+   "start": 38.092,
+   "end": 38.162
+  },
+  {
+   "word": "seasons",
+   "start": 38.208,
+   "end": 38.603
+  },
+  {
+   "word": "could",
+   "start": 38.649,
+   "end": 38.8
+  },
+  {
+   "word": "swing",
+   "start": 38.835,
+   "end": 39.09
+  },
+  {
+   "word": "wildly.",
+   "start": 39.172,
+   "end": 39.891
+  },
+  {
+   "word": "So",
+   "start": 40.333,
+   "end": 40.495
+  },
+  {
+   "word": "one",
+   "start": 40.576,
+   "end": 40.739
+  },
+  {
+   "word": "night",
+   "start": 40.774,
+   "end": 40.971
+  },
+  {
+   "word": "without",
+   "start": 41.006,
+   "end": 41.285
+  },
+  {
+   "word": "the",
+   "start": 41.319,
+   "end": 41.389
+  },
+  {
+   "word": "Moon",
+   "start": 41.447,
+   "end": 41.656
+  },
+  {
+   "word": "is",
+   "start": 41.714,
+   "end": 41.784
+  },
+  {
+   "word": "just",
+   "start": 41.842,
+   "end": 42.004
+  },
+  {
+   "word": "darker.",
+   "start": 42.051,
+   "end": 42.701
+  },
+  {
+   "word": "A",
+   "start": 43.398,
+   "end": 43.467
+  },
+  {
+   "word": "million",
+   "start": 43.549,
+   "end": 43.85
+  },
+  {
+   "word": "years",
+   "start": 43.908,
+   "end": 44.152
+  },
+  {
+   "word": "without",
+   "start": 44.199,
+   "end": 44.535
+  },
+  {
+   "word": "it",
+   "start": 44.593,
+   "end": 44.721
+  },
+  {
+   "word": "could",
+   "start": 44.791,
+   "end": 44.953
+  },
+  {
+   "word": "be",
+   "start": 44.977,
+   "end": 45.046
+  },
+  {
+   "word": "a",
+   "start": 45.081,
+   "end": 45.104
+  },
+  {
+   "word": "different",
+   "start": 45.162,
+   "end": 45.464
+  },
+  {
+   "word": "planet.",
+   "start": 45.511,
+   "end": 46.254
+  }
+ ]
+}

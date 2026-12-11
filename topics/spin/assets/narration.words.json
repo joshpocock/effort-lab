@@ -1,0 +1,566 @@
+{
+ "text": "What if Earth stopped spinning, all at once? Everything that isn't fixed to the bedrock keeps going. At the equator, that's about sixteen hundred kilometres an hour. People, cars and buildings, thrown east. Then the air. The atmosphere keeps moving too, and sweeps across the ground faster than any storm. Next, the oceans. Without the spin, the bulge at the equator settles, and the water flows toward the poles. And the day changes. One side of Earth faces the Sun for six months. The other side sits in darkness for six months. So a planet that stops for one second is a disaster. A planet that stays stopped becomes a different world.",
+ "voice": "ElevenLabs voice JBFqnCBsd6RMkjVDRZzb, eleven_v4",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "if",
+   "start": 0.32,
+   "end": 0.48
+  },
+  {
+   "word": "Earth",
+   "start": 0.56,
+   "end": 0.88
+  },
+  {
+   "word": "stopped",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "word": "spinning",
+   "start": 1.44,
+   "end": 2.24
+  },
+  {
+   "word": "all",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "word": "at",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "word": "once",
+   "start": 2.64,
+   "end": 3.4
+  },
+  {
+   "word": "Everything",
+   "start": 3.76,
+   "end": 4.16
+  },
+  {
+   "word": "that",
+   "start": 4.24,
+   "end": 4.32
+  },
+  {
+   "word": "isn't",
+   "start": 4.4,
+   "end": 4.64
+  },
+  {
+   "word": "fixed",
+   "start": 4.72,
+   "end": 5.04
+  },
+  {
+   "word": "to",
+   "start": 5.08,
+   "end": 5.12
+  },
+  {
+   "word": "the",
+   "start": 5.16,
+   "end": 5.2
+  },
+  {
+   "word": "bedrock",
+   "start": 5.28,
+   "end": 5.84
+  },
+  {
+   "word": "keeps",
+   "start": 5.88,
+   "end": 6.08
+  },
+  {
+   "word": "going",
+   "start": 6.16,
+   "end": 6.84
+  },
+  {
+   "word": "At",
+   "start": 7.12,
+   "end": 7.28
+  },
+  {
+   "word": "the",
+   "start": 7.36,
+   "end": 7.4
+  },
+  {
+   "word": "equator",
+   "start": 7.44,
+   "end": 8.24
+  },
+  {
+   "word": "that's",
+   "start": 8.32,
+   "end": 8.48
+  },
+  {
+   "word": "about",
+   "start": 8.6,
+   "end": 8.72
+  },
+  {
+   "word": "sixteen",
+   "start": 8.88,
+   "end": 9.28
+  },
+  {
+   "word": "hundred",
+   "start": 9.36,
+   "end": 9.68
+  },
+  {
+   "word": "kilometres",
+   "start": 9.84,
+   "end": 10.32
+  },
+  {
+   "word": "an",
+   "start": 10.4,
+   "end": 10.48
+  },
+  {
+   "word": "hour",
+   "start": 10.64,
+   "end": 11.08
+  },
+  {
+   "word": "People",
+   "start": 11.36,
+   "end": 12.0
+  },
+  {
+   "word": "cars",
+   "start": 12.08,
+   "end": 12.48
+  },
+  {
+   "word": "and",
+   "start": 12.56,
+   "end": 12.72
+  },
+  {
+   "word": "buildings",
+   "start": 12.88,
+   "end": 13.52
+  },
+  {
+   "word": "thrown",
+   "start": 13.6,
+   "end": 14.0
+  },
+  {
+   "word": "east",
+   "start": 14.08,
+   "end": 14.48
+  },
+  {
+   "word": "Then",
+   "start": 15.04,
+   "end": 15.36
+  },
+  {
+   "word": "the",
+   "start": 15.52,
+   "end": 15.6
+  },
+  {
+   "word": "air",
+   "start": 15.68,
+   "end": 16.32
+  },
+  {
+   "word": "The",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "word": "atmosphere",
+   "start": 16.84,
+   "end": 17.36
+  },
+  {
+   "word": "keeps",
+   "start": 17.4,
+   "end": 17.6
+  },
+  {
+   "word": "moving",
+   "start": 17.68,
+   "end": 18.0
+  },
+  {
+   "word": "too",
+   "start": 18.16,
+   "end": 18.56
+  },
+  {
+   "word": "and",
+   "start": 18.64,
+   "end": 18.72
+  },
+  {
+   "word": "sweeps",
+   "start": 18.8,
+   "end": 19.12
+  },
+  {
+   "word": "across",
+   "start": 19.2,
+   "end": 19.44
+  },
+  {
+   "word": "the",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "word": "ground",
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "word": "faster",
+   "start": 20.08,
+   "end": 20.4
+  },
+  {
+   "word": "than",
+   "start": 20.48,
+   "end": 20.72
+  },
+  {
+   "word": "any",
+   "start": 20.84,
+   "end": 20.96
+  },
+  {
+   "word": "storm",
+   "start": 21.04,
+   "end": 22.0
+  },
+  {
+   "word": "Next",
+   "start": 22.48,
+   "end": 22.76
+  },
+  {
+   "word": "the",
+   "start": 22.8,
+   "end": 22.88
+  },
+  {
+   "word": "oceans",
+   "start": 22.96,
+   "end": 24.08
+  },
+  {
+   "word": "Without",
+   "start": 24.4,
+   "end": 24.44
+  },
+  {
+   "word": "the",
+   "start": 24.48,
+   "end": 24.56
+  },
+  {
+   "word": "spin",
+   "start": 24.96,
+   "end": 25.24
+  },
+  {
+   "word": "the",
+   "start": 25.28,
+   "end": 25.36
+  },
+  {
+   "word": "bulge",
+   "start": 25.6,
+   "end": 25.72
+  },
+  {
+   "word": "at",
+   "start": 25.76,
+   "end": 25.84
+  },
+  {
+   "word": "the",
+   "start": 25.88,
+   "end": 25.92
+  },
+  {
+   "word": "equator",
+   "start": 26.16,
+   "end": 26.6
+  },
+  {
+   "word": "settles",
+   "start": 26.72,
+   "end": 27.28
+  },
+  {
+   "word": "and",
+   "start": 27.36,
+   "end": 27.4
+  },
+  {
+   "word": "the",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "word": "water",
+   "start": 27.84,
+   "end": 27.92
+  },
+  {
+   "word": "flows",
+   "start": 28.24,
+   "end": 28.32
+  },
+  {
+   "word": "toward",
+   "start": 28.48,
+   "end": 28.68
+  },
+  {
+   "word": "the",
+   "start": 28.72,
+   "end": 28.8
+  },
+  {
+   "word": "poles",
+   "start": 28.96,
+   "end": 29.92
+  },
+  {
+   "word": "And",
+   "start": 30.08,
+   "end": 30.12
+  },
+  {
+   "word": "the",
+   "start": 30.16,
+   "end": 30.24
+  },
+  {
+   "word": "day",
+   "start": 30.48,
+   "end": 30.56
+  },
+  {
+   "word": "changes",
+   "start": 31.12,
+   "end": 31.76
+  },
+  {
+   "word": "One",
+   "start": 32.0,
+   "end": 32.08
+  },
+  {
+   "word": "side",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "word": "of",
+   "start": 32.4,
+   "end": 32.48
+  },
+  {
+   "word": "Earth",
+   "start": 32.72,
+   "end": 32.88
+  },
+  {
+   "word": "faces",
+   "start": 33.2,
+   "end": 33.28
+  },
+  {
+   "word": "the",
+   "start": 33.36,
+   "end": 33.44
+  },
+  {
+   "word": "Sun",
+   "start": 33.68,
+   "end": 33.76
+  },
+  {
+   "word": "for",
+   "start": 33.84,
+   "end": 33.92
+  },
+  {
+   "word": "six",
+   "start": 34.16,
+   "end": 34.24
+  },
+  {
+   "word": "months",
+   "start": 34.64,
+   "end": 35.12
+  },
+  {
+   "word": "The",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "word": "other",
+   "start": 35.44,
+   "end": 35.52
+  },
+  {
+   "word": "side",
+   "start": 35.84,
+   "end": 35.92
+  },
+  {
+   "word": "sits",
+   "start": 36.0,
+   "end": 36.24
+  },
+  {
+   "word": "in",
+   "start": 36.32,
+   "end": 36.4
+  },
+  {
+   "word": "darkness",
+   "start": 36.64,
+   "end": 36.96
+  },
+  {
+   "word": "for",
+   "start": 37.04,
+   "end": 37.12
+  },
+  {
+   "word": "six",
+   "start": 37.28,
+   "end": 37.36
+  },
+  {
+   "word": "months",
+   "start": 37.68,
+   "end": 38.48
+  },
+  {
+   "word": "So",
+   "start": 38.72,
+   "end": 38.8
+  },
+  {
+   "word": "a",
+   "start": 38.88,
+   "end": 38.96
+  },
+  {
+   "word": "planet",
+   "start": 39.28,
+   "end": 39.36
+  },
+  {
+   "word": "that",
+   "start": 39.44,
+   "end": 39.52
+  },
+  {
+   "word": "stops",
+   "start": 39.84,
+   "end": 39.92
+  },
+  {
+   "word": "for",
+   "start": 40.08,
+   "end": 40.16
+  },
+  {
+   "word": "one",
+   "start": 40.32,
+   "end": 40.48
+  },
+  {
+   "word": "second",
+   "start": 40.88,
+   "end": 41.04
+  },
+  {
+   "word": "is",
+   "start": 41.12,
+   "end": 41.2
+  },
+  {
+   "word": "a",
+   "start": 41.24,
+   "end": 41.28
+  },
+  {
+   "word": "disaster",
+   "start": 41.44,
+   "end": 42.48
+  },
+  {
+   "word": "A",
+   "start": 42.64,
+   "end": 42.8
+  },
+  {
+   "word": "planet",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "word": "that",
+   "start": 43.12,
+   "end": 43.28
+  },
+  {
+   "word": "stays",
+   "start": 43.36,
+   "end": 43.68
+  },
+  {
+   "word": "stopped",
+   "start": 44.0,
+   "end": 44.24
+  },
+  {
+   "word": "becomes",
+   "start": 44.4,
+   "end": 44.64
+  },
+  {
+   "word": "a",
+   "start": 44.72,
+   "end": 44.8
+  },
+  {
+   "word": "different",
+   "start": 45.12,
+   "end": 45.2
+  },
+  {
+   "word": "world",
+   "start": 45.6,
+   "end": 45.92
+  }
+ ]
+}
